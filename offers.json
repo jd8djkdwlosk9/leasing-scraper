@@ -1,6 +1,6 @@
 {
-    "generated": "2026-11-27T10:46:04+00:00",
-    "count": 9,
+    "generated": "2026-11-28T13:30:24+00:00",
+    "count": 7,
     "offers": [
         {
             "source": "toprate24.de",
@@ -17,36 +17,6 @@
                     "Innovation Paket"
                 ],
                 "checked_at": "2026-10-15 11:16:09"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "afe5c4ec-968d-4a74-a2de-753112f40a72_83f01b5d-a625-4171-9d33-bc3f9322df9c",
-            "title": "BMW iX xDrive45 M Sport AHK Driv.Assist.Prof Kamera",
-            "price": "625,17 €/mtl.",
-            "url": "https://www.goleasy.de/forward/afe5c4ec-968d-4a74-a2de-753112f40a72/leasing/83f01b5d-a625-4171-9d33-bc3f9322df9c?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/6c/6c851ef5-3825-4394-be96-9f9e52175349?rule=mo-640.jpg",
-            "equipment": {
-                "status": "unknown",
-                "matches": false,
-                "color": "Schwarz",
-                "features": [],
-                "checked_at": "2026-11-27 11:46:02"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "274bd212-6c63-40ea-a1fb-523b50ccae73_96a7e3d3-7ce2-4346-b47e-4b16d524fd9d",
-            "title": "BMW iX xDrive45 M-Sport SkyLou. DA/PA-Pro Leas 649,-",
-            "price": "648,55 €/mtl.",
-            "url": "https://www.goleasy.de/forward/274bd212-6c63-40ea-a1fb-523b50ccae73/leasing/96a7e3d3-7ce2-4346-b47e-4b16d524fd9d?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/74/74ba1ac7-fedf-464d-89c3-81f6407664a2?rule=mo-640.jpg",
-            "equipment": {
-                "status": "unknown",
-                "matches": false,
-                "color": "Schwarz",
-                "features": [],
-                "checked_at": "2026-11-27 11:46:03"
             }
         },
         {
@@ -130,7 +100,7 @@
             "source": "mister-leasing.de",
             "id": "519xl4I",
             "title": "BMW iX xDrive60 M Sport Pro AHK Luftfederung 22Zoll M Sport Pro – 544 PS",
-            "price": "895,00 €/mtl. (27M/5.000km)",
+            "price": "888,00 €/mtl. (27M/5.000km)",
             "url": "https://mister-leasing.de/fahrzeug/519xl4I",
             "image": "https://rpmzovgeudcbljqjsjpb.supabase.co/storage/v1/object/public/vehicle-images/feed/441884757203/219627/v20261110131144-219627_1.jpg",
             "color": "Blau",
