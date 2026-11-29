@@ -1,12 +1,12 @@
 {
-    "generated": "2026-11-28T13:30:24+00:00",
-    "count": 7,
+    "generated": "2026-11-29T15:31:15+00:00",
+    "count": 6,
     "offers": [
         {
             "source": "toprate24.de",
             "id": "632438",
             "title": "BMW iX xDrive60 M Sportpaket AHK Luftfederung 22Zoll",
-            "price": "895,– €/mtl.",
+            "price": "888,– €/mtl.",
             "url": "https://www.toprate24.de/bmw-ix-leasing-x__632438.php",
             "image": "https://img.autrado.de/2216/18588761_640.jpg",
             "equipment": {
@@ -47,21 +47,6 @@
                 "color": "Grau",
                 "features": [],
                 "checked_at": "2026-11-27 11:46:04"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "8562cf2a-fa04-4037-bde7-7d04035545aa_9d66fdfe-7967-4c14-b4d7-743658580386",
-            "title": "BMW iX 45 M SPORT DAProf 360° AHK H/K Leas 698,-oA",
-            "price": "697,99 €/mtl.",
-            "url": "https://www.goleasy.de/forward/8562cf2a-fa04-4037-bde7-7d04035545aa/leasing/9d66fdfe-7967-4c14-b4d7-743658580386?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/ba/ba1fa3c5-adda-44cd-9ff3-7cced17e49d3?rule=mo-640.jpg",
-            "equipment": {
-                "status": "reject",
-                "matches": false,
-                "color": "Weiß",
-                "features": [],
-                "checked_at": "2026-11-13 10:31:05"
             }
         },
         {
