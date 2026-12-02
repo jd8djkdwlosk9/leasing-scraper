@@ -1799,5 +1799,12 @@
         "color": "Grau",
         "features": [],
         "checked_at": "2026-11-27 11:46:04"
+    },
+    "goleasy.de::aa252d71-38e7-4e8d-b952-756faeecaeb4_33ac3f67-74f5-4fb0-b5ff-5725c1e91a90": {
+        "status": "reject",
+        "matches": false,
+        "color": "Grau",
+        "features": [],
+        "checked_at": "2026-12-02 15:15:41"
     }
 }
