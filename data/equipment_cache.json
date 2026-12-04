@@ -1820,5 +1820,12 @@
         "color": "Grau",
         "features": [],
         "checked_at": "2026-12-03 14:16:09"
+    },
+    "goleasy.de::afe5c4ec-968d-4a74-a2de-753112f40a72_249e91eb-0196-4d17-b614-51ad2f18a353": {
+        "status": "unknown",
+        "matches": false,
+        "color": "Schwarz",
+        "features": [],
+        "checked_at": "2026-12-04 14:01:11"
     }
 }

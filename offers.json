@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-03T13:16:09+00:00",
-    "count": 8,
+    "generated": "2026-12-04T13:01:11+00:00",
+    "count": 6,
     "offers": [
         {
             "source": "toprate24.de",
@@ -36,47 +36,17 @@
         },
         {
             "source": "goleasy.de",
-            "id": "234e500a-a702-4cd3-a64b-1764c5393c23_b830bded-b344-4263-9c56-12e9f6db1b53",
-            "title": "BMW iX xDrive45 M Sport AHK Driv.Assist.Prof LED Kam",
-            "price": "663,95 €/mtl.",
-            "url": "https://www.goleasy.de/forward/234e500a-a702-4cd3-a64b-1764c5393c23/leasing/b830bded-b344-4263-9c56-12e9f6db1b53?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/27/2759c335-c931-4c39-abda-3c6a813f2ad5?rule=mo-640.jpg",
-            "equipment": {
-                "status": "reject",
-                "matches": false,
-                "color": "Weiß",
-                "features": [],
-                "checked_at": "2026-11-27 11:46:03"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "aa252d71-38e7-4e8d-b952-756faeecaeb4_33ac3f67-74f5-4fb0-b5ff-5725c1e91a90",
+            "id": "afe5c4ec-968d-4a74-a2de-753112f40a72_249e91eb-0196-4d17-b614-51ad2f18a353",
             "title": "BMW iX xDrive45 M Sport AHK Driv.Assist.Prof Kamera",
-            "price": "672,64 €/mtl.",
-            "url": "https://www.goleasy.de/forward/aa252d71-38e7-4e8d-b952-756faeecaeb4/leasing/33ac3f67-74f5-4fb0-b5ff-5725c1e91a90?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/96/96e92958-2cdc-4211-ad88-fd22358a84bf?rule=mo-640.jpg",
+            "price": "691,27 €/mtl.",
+            "url": "https://www.goleasy.de/forward/afe5c4ec-968d-4a74-a2de-753112f40a72/leasing/249e91eb-0196-4d17-b614-51ad2f18a353?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/6c/6c851ef5-3825-4394-be96-9f9e52175349?rule=mo-640.jpg",
             "equipment": {
-                "status": "reject",
+                "status": "unknown",
                 "matches": false,
-                "color": "Grau",
+                "color": "Schwarz",
                 "features": [],
-                "checked_at": "2026-12-02 15:15:41"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "cabe5754-4776-4257-a312-e3e80278deb2_10873829-585f-45be-acaf-bfa0155030f1",
-            "title": "BMW iX xDrive45 M Sport AHK Driv.Assist.Prof Kamera",
-            "price": "672,72 €/mtl.",
-            "url": "https://www.goleasy.de/forward/cabe5754-4776-4257-a312-e3e80278deb2/leasing/10873829-585f-45be-acaf-bfa0155030f1?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/32/32397ee3-7fae-4ec7-85a6-059518e0448b?rule=mo-640.jpg",
-            "equipment": {
-                "status": "reject",
-                "matches": false,
-                "color": "Grau",
-                "features": [],
-                "checked_at": "2026-12-03 14:16:09"
+                "checked_at": "2026-12-04 14:01:11"
             }
         },
         {
