@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-04T13:01:11+00:00",
-    "count": 6,
+    "generated": "2026-12-05T09:46:02+00:00",
+    "count": 7,
     "offers": [
         {
             "source": "toprate24.de",
@@ -21,6 +21,21 @@
         },
         {
             "source": "goleasy.de",
+            "id": "375d57a5-45b2-43ef-bb45-8dbcb4a273d3_a79996b5-92c9-47f3-bd33-2c5972d04bd8",
+            "title": "BMW iX xD 45 M SPORT DAPr B/W 2ACHS AHK 649,-/0Anz.",
+            "price": "648,99 €/mtl.",
+            "url": "https://www.goleasy.de/forward/375d57a5-45b2-43ef-bb45-8dbcb4a273d3/leasing/a79996b5-92c9-47f3-bd33-2c5972d04bd8?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/27/27eac219-ae4d-4aa1-a80f-ed38f68a0c1a?rule=mo-640.jpg",
+            "equipment": {
+                "status": "unknown",
+                "matches": false,
+                "color": "Schwarz",
+                "features": [],
+                "checked_at": "2026-12-05 10:46:01"
+            }
+        },
+        {
+            "source": "goleasy.de",
             "id": "91acb3ce-0e78-4d59-8127-960ed7857bc9_ae1b1478-332e-446c-b8a0-b7d4501fb777",
             "title": "BMW iX xDrive45 AHK*DrivAssProf*ParkAssProf*Harman",
             "price": "659,50 €/mtl.",
@@ -36,17 +51,17 @@
         },
         {
             "source": "goleasy.de",
-            "id": "afe5c4ec-968d-4a74-a2de-753112f40a72_249e91eb-0196-4d17-b614-51ad2f18a353",
-            "title": "BMW iX xDrive45 M Sport AHK Driv.Assist.Prof Kamera",
-            "price": "691,27 €/mtl.",
-            "url": "https://www.goleasy.de/forward/afe5c4ec-968d-4a74-a2de-753112f40a72/leasing/249e91eb-0196-4d17-b614-51ad2f18a353?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/6c/6c851ef5-3825-4394-be96-9f9e52175349?rule=mo-640.jpg",
+            "id": "5d11e400-012d-42db-9790-0c230274a2be_e7c1478b-37d9-48d1-84aa-dc16e139f715",
+            "title": "BMW iX xD 45 M SPORT HUD DAProf H/K AHK 360° 23\"",
+            "price": "667,05 €/mtl.",
+            "url": "https://www.goleasy.de/forward/5d11e400-012d-42db-9790-0c230274a2be/leasing/e7c1478b-37d9-48d1-84aa-dc16e139f715?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/0f/0fe801a8-5caa-4e4e-8106-29eb7415bf04?rule=mo-640.jpg",
             "equipment": {
-                "status": "unknown",
+                "status": "reject",
                 "matches": false,
-                "color": "Schwarz",
+                "color": "Weiß",
                 "features": [],
-                "checked_at": "2026-12-04 14:01:11"
+                "checked_at": "2026-12-05 10:46:02"
             }
         },
         {
