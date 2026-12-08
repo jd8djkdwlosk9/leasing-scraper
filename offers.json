@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-07T16:15:34+00:00",
+    "generated": "2026-12-08T15:00:44+00:00",
     "count": 7,
     "offers": [
         {
@@ -31,22 +31,7 @@
                 "matches": false,
                 "color": "Schwarz",
                 "features": [],
-                "checked_at": "2026-12-07 17:15:34"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "91acb3ce-0e78-4d59-8127-960ed7857bc9_ae1b1478-332e-446c-b8a0-b7d4501fb777",
-            "title": "BMW iX xDrive45 AHK*DrivAssProf*ParkAssProf*Harman",
-            "price": "659,50 €/mtl.",
-            "url": "https://www.goleasy.de/forward/91acb3ce-0e78-4d59-8127-960ed7857bc9/leasing/ae1b1478-332e-446c-b8a0-b7d4501fb777?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/49/490ba7d2-11dc-4835-a53f-ca645720ee5c?rule=mo-640.jpg",
-            "equipment": {
-                "status": "reject",
-                "matches": false,
-                "color": "Weiß",
-                "features": [],
-                "checked_at": "2026-12-03 14:16:09"
+                "checked_at": "2026-12-08 16:00:43"
             }
         },
         {
@@ -55,13 +40,28 @@
             "title": "BMW iX xD 45 M SPORT HUD DAProf H/K AHK 360° 23\"",
             "price": "667,05 €/mtl.",
             "url": "https://www.goleasy.de/forward/5d11e400-012d-42db-9790-0c230274a2be/leasing/e7c1478b-37d9-48d1-84aa-dc16e139f715?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/0f/0fe801a8-5caa-4e4e-8106-29eb7415bf04?rule=mo-640.jpg",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/23/23fa5e79-2c97-48fa-aa6e-da9f4818d5ce?rule=mo-640.jpg",
             "equipment": {
                 "status": "reject",
                 "matches": false,
                 "color": "Weiß",
                 "features": [],
                 "checked_at": "2026-12-05 10:46:02"
+            }
+        },
+        {
+            "source": "goleasy.de",
+            "id": "67552ba4-ffb2-4ad5-b858-197a0fdc6488_5ca9126a-a2f5-4847-a628-ed1c1700469d",
+            "title": "BMW iX 45 M SPORT DAPr 360° AHK MultiSi Leas 698",
+            "price": "697,99 €/mtl.",
+            "url": "https://www.goleasy.de/forward/67552ba4-ffb2-4ad5-b858-197a0fdc6488/leasing/5ca9126a-a2f5-4847-a628-ed1c1700469d?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/0c/0c19c718-891a-48ab-adc8-6b14eb9ea10a?rule=mo-640.jpg",
+            "equipment": {
+                "status": "reject",
+                "matches": false,
+                "color": "Weiß",
+                "features": [],
+                "checked_at": "2026-12-08 16:00:44"
             }
         },
         {
@@ -100,7 +100,7 @@
             "source": "mister-leasing.de",
             "id": "519xl4I",
             "title": "BMW iX xDrive60 M Sport Pro AHK Luftfederung 22Zoll M Sport Pro – 544 PS",
-            "price": "888,00 €/mtl. (27M/5.000km)",
+            "price": "861,00 €/mtl. (27M/5.000km)",
             "url": "https://mister-leasing.de/fahrzeug/519xl4I",
             "image": "https://rpmzovgeudcbljqjsjpb.supabase.co/storage/v1/object/public/vehicle-images/feed/441884757203/219627/v20261110131144-219627_1.jpg",
             "color": "Blau",
