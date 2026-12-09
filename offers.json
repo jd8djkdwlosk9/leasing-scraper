@@ -1,12 +1,12 @@
 {
-    "generated": "2026-12-08T15:00:44+00:00",
-    "count": 7,
+    "generated": "2026-12-09T13:15:45+00:00",
+    "count": 6,
     "offers": [
         {
             "source": "toprate24.de",
             "id": "632438",
             "title": "BMW iX xDrive60 M Sportpaket AHK Luftfederung 22Zoll",
-            "price": "888,– €/mtl.",
+            "price": "861,– €/mtl.",
             "url": "https://www.toprate24.de/bmw-ix-leasing-x__632438.php",
             "image": "https://img.autrado.de/2216/18588761_640.jpg",
             "equipment": {
@@ -31,7 +31,7 @@
                 "matches": false,
                 "color": "Schwarz",
                 "features": [],
-                "checked_at": "2026-12-08 16:00:43"
+                "checked_at": "2026-12-09 14:15:45"
             }
         },
         {
@@ -77,23 +77,6 @@
                 "color": "Grau",
                 "features": [],
                 "checked_at": "2026-11-01 17:31:04"
-            }
-        },
-        {
-            "source": "mister-leasing.de",
-            "id": "X1uf526",
-            "title": "BMW iX xDrive45 – 408 PS",
-            "price": "593,81 €/mtl. (27M/10.000km)",
-            "url": "https://mister-leasing.de/fahrzeug/X1uf526",
-            "image": "https://rpmzovgeudcbljqjsjpb.supabase.co/storage/v1/object/public/vehicle-images/froettmaning-261113/X1uf526_iX-xDrive45.jpg",
-            "color": "Alpinweiß uni",
-            "list_price": 99600,
-            "equipment": {
-                "status": "reject",
-                "matches": false,
-                "color": "Alpinweiß uni",
-                "features": [],
-                "checked_at": "2026-11-14 15:16:13"
             }
         },
         {
