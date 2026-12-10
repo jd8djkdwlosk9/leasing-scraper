@@ -1,37 +1,20 @@
 {
-    "generated": "2026-12-09T13:15:45+00:00",
-    "count": 6,
+    "generated": "2026-12-10T16:31:03+00:00",
+    "count": 5,
     "offers": [
         {
-            "source": "toprate24.de",
-            "id": "632438",
-            "title": "BMW iX xDrive60 M Sportpaket AHK Luftfederung 22Zoll",
-            "price": "861,– €/mtl.",
-            "url": "https://www.toprate24.de/bmw-ix-leasing-x__632438.php",
-            "image": "https://img.autrado.de/2216/18588761_640.jpg",
+            "source": "goleasy.de",
+            "id": "4c84b9ce-6e37-4951-bffc-f996c6aad9ee_02bca9a3-8c40-4628-8c3c-55b34fee7c92",
+            "title": "BMW iX xDrive45 M-Sport AHK DA/PA-Pro H/K Leas 649,-",
+            "price": "649,00 €/mtl.",
+            "url": "https://www.goleasy.de/forward/4c84b9ce-6e37-4951-bffc-f996c6aad9ee/leasing/02bca9a3-8c40-4628-8c3c-55b34fee7c92?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/47/47522d3f-915c-40c5-a45e-d5b72f30f1ce?rule=mo-640.jpg",
             "equipment": {
                 "status": "reject",
                 "matches": false,
-                "color": "Blau",
-                "features": [
-                    "Innovation Paket"
-                ],
-                "checked_at": "2026-10-15 11:16:09"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "375d57a5-45b2-43ef-bb45-8dbcb4a273d3_a79996b5-92c9-47f3-bd33-2c5972d04bd8",
-            "title": "BMW iX xD 45 M SPORT DAPr B/W 2ACHS AHK 649,-/0Anz.",
-            "price": "648,99 €/mtl.",
-            "url": "https://www.goleasy.de/forward/375d57a5-45b2-43ef-bb45-8dbcb4a273d3/leasing/a79996b5-92c9-47f3-bd33-2c5972d04bd8?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/27/27eac219-ae4d-4aa1-a80f-ed38f68a0c1a?rule=mo-640.jpg",
-            "equipment": {
-                "status": "unknown",
-                "matches": false,
-                "color": "Schwarz",
+                "color": "Weiß",
                 "features": [],
-                "checked_at": "2026-12-09 14:15:45"
+                "checked_at": "2026-12-10 17:31:03"
             }
         },
         {
