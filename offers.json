@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-11T14:30:58+00:00",
-    "count": 5,
+    "generated": "2026-12-12T09:45:29+00:00",
+    "count": 6,
     "offers": [
         {
             "source": "goleasy.de",
@@ -30,6 +30,21 @@
                 "color": "Weiß",
                 "features": [],
                 "checked_at": "2026-12-05 10:46:02"
+            }
+        },
+        {
+            "source": "goleasy.de",
+            "id": "4753a673-a82e-458c-98bf-d579d18b0118_a63799ec-632e-4736-870e-9bc2c427dd92",
+            "title": "BMW iX xDr 45 M SPORT PRO DrPro,AHK,Lea.o.Anz.666,-",
+            "price": "696,48 €/mtl.",
+            "url": "https://www.goleasy.de/forward/4753a673-a82e-458c-98bf-d579d18b0118/leasing/a63799ec-632e-4736-870e-9bc2c427dd92?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/58/589dc23d-4254-4fec-9595-fb48769cadd0?rule=mo-640.jpg",
+            "equipment": {
+                "status": "reject",
+                "matches": false,
+                "color": "Weiß",
+                "features": [],
+                "checked_at": "2026-12-12 10:45:29"
             }
         },
         {
