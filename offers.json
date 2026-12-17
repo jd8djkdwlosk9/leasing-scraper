@@ -1,35 +1,20 @@
 {
-    "generated": "2026-12-16T14:01:04+00:00",
-    "count": 7,
+    "generated": "2026-12-17T09:46:08+00:00",
+    "count": 6,
     "offers": [
         {
             "source": "goleasy.de",
-            "id": "4c84b9ce-6e37-4951-bffc-f996c6aad9ee_02bca9a3-8c40-4628-8c3c-55b34fee7c92",
-            "title": "BMW iX xDrive45 M-Sport AHK DA/PA-Pro H/K Leas 649,-",
-            "price": "649,00 €/mtl.",
-            "url": "https://www.goleasy.de/forward/4c84b9ce-6e37-4951-bffc-f996c6aad9ee/leasing/02bca9a3-8c40-4628-8c3c-55b34fee7c92?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/47/47522d3f-915c-40c5-a45e-d5b72f30f1ce?rule=mo-640.jpg",
+            "id": "4aa561c2-19d6-4ec1-8471-d53dc61fe027_f59d69ab-1c58-4c4a-ac41-f7d505e9d699",
+            "title": "BMW iX xDrive45 M Sport Pro AHK DAProf StpGo HK Mem",
+            "price": "679,00 €/mtl.",
+            "url": "https://www.goleasy.de/forward/4aa561c2-19d6-4ec1-8471-d53dc61fe027/leasing/f59d69ab-1c58-4c4a-ac41-f7d505e9d699?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/be/bed41438-6bed-49f3-a077-4fe60d612b52?rule=mo-640.jpg",
             "equipment": {
                 "status": "reject",
                 "matches": false,
-                "color": "Weiß",
+                "color": "Grau",
                 "features": [],
-                "checked_at": "2026-12-10 17:31:03"
-            }
-        },
-        {
-            "source": "goleasy.de",
-            "id": "5d11e400-012d-42db-9790-0c230274a2be_e7c1478b-37d9-48d1-84aa-dc16e139f715",
-            "title": "BMW iX xD 45 M SPORT HUD DAProf H/K AHK 360° 23\"",
-            "price": "667,05 €/mtl.",
-            "url": "https://www.goleasy.de/forward/5d11e400-012d-42db-9790-0c230274a2be/leasing/e7c1478b-37d9-48d1-84aa-dc16e139f715?source=redirect",
-            "image": "https://img.classistatic.de/api/v1/mo-prod/images/23/23fa5e79-2c97-48fa-aa6e-da9f4818d5ce?rule=mo-640.jpg",
-            "equipment": {
-                "status": "reject",
-                "matches": false,
-                "color": "Weiß",
-                "features": [],
-                "checked_at": "2026-12-05 10:46:02"
+                "checked_at": "2026-12-17 10:46:08"
             }
         },
         {
