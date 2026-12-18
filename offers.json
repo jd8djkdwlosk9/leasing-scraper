@@ -1,7 +1,22 @@
 {
-    "generated": "2026-12-17T09:46:08+00:00",
-    "count": 6,
+    "generated": "2026-12-18T10:45:29+00:00",
+    "count": 8,
     "offers": [
+        {
+            "source": "goleasy.de",
+            "id": "e46c90ab-20ba-472e-9207-62582e134ae9_ac15a7d5-face-420a-aa70-8502eb1e45a7",
+            "title": "BMW iX xDrive45 AHK Driv.Assist.Prof Harman/K LED",
+            "price": "671,20 €/mtl.",
+            "url": "https://www.goleasy.de/forward/e46c90ab-20ba-472e-9207-62582e134ae9/leasing/ac15a7d5-face-420a-aa70-8502eb1e45a7?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/4a/4a828f2e-7c42-4329-86e3-2869b52a016c?rule=mo-640.jpg",
+            "equipment": {
+                "status": "reject",
+                "matches": false,
+                "color": "Blau",
+                "features": [],
+                "checked_at": "2026-12-18 11:45:29"
+            }
+        },
         {
             "source": "goleasy.de",
             "id": "4aa561c2-19d6-4ec1-8471-d53dc61fe027_f59d69ab-1c58-4c4a-ac41-f7d505e9d699",
@@ -45,6 +60,21 @@
                 "color": "Weiß",
                 "features": [],
                 "checked_at": "2026-12-12 10:45:29"
+            }
+        },
+        {
+            "source": "goleasy.de",
+            "id": "83886801-aecd-4444-8da3-aa6ed2b6bc7b_1dd9d27d-07ce-48f4-936d-bfb31b330165",
+            "title": "BMW iX xDrive45 M Sport AHK Driv.Assist.Prof Kamera",
+            "price": "698,39 €/mtl.",
+            "url": "https://www.goleasy.de/forward/83886801-aecd-4444-8da3-aa6ed2b6bc7b/leasing/1dd9d27d-07ce-48f4-936d-bfb31b330165?source=redirect",
+            "image": "https://img.classistatic.de/api/v1/mo-prod/images/e4/e4a6e236-e219-4120-8fb2-2e06785a451b?rule=mo-640.jpg",
+            "equipment": {
+                "status": "reject",
+                "matches": false,
+                "color": "Grau",
+                "features": [],
+                "checked_at": "2026-12-18 11:45:29"
             }
         },
         {

@@ -1883,5 +1883,19 @@
         "color": "Grau",
         "features": [],
         "checked_at": "2026-12-17 10:46:08"
+    },
+    "goleasy.de::e46c90ab-20ba-472e-9207-62582e134ae9_ac15a7d5-face-420a-aa70-8502eb1e45a7": {
+        "status": "reject",
+        "matches": false,
+        "color": "Blau",
+        "features": [],
+        "checked_at": "2026-12-18 11:45:29"
+    },
+    "goleasy.de::83886801-aecd-4444-8da3-aa6ed2b6bc7b_1dd9d27d-07ce-48f4-936d-bfb31b330165": {
+        "status": "reject",
+        "matches": false,
+        "color": "Grau",
+        "features": [],
+        "checked_at": "2026-12-18 11:45:29"
     }
 }
